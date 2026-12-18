@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 64" width="1200" height="64" role="img" aria-label="About me"><title>About me</title>
+<defs>
+  <linearGradient id="fl" x1="0" x2="1"><stop offset="0" stop-color="#c4912f" stop-opacity="0"/><stop offset="1" stop-color="#c4912f"/></linearGradient>
+  <linearGradient id="fr" x1="0" x2="1"><stop offset="0" stop-color="#c4912f"/><stop offset="1" stop-color="#c4912f" stop-opacity="0"/></linearGradient>
+</defs>
+<style>@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}.gl{transform-origin:100% 50%;transform-box:fill-box;animation:grow 1.6s ease-out both}.gr{transform-origin:0% 50%;transform-box:fill-box;animation:grow 1.6s ease-out both}@keyframes tw{from{opacity:.25}to{opacity:1}}.tw{animation:tw 2.8s ease-in-out infinite alternate}@media (prefers-reduced-motion:reduce){.gl,.gr,.tw{animation:none}}</style>
+<rect class="gl" x="70" y="31.3" width="404.0" height="1.4" fill="url(#fl)"/>
+<rect class="gr" x="726.0" y="31.3" width="404.0" height="1.4" fill="url(#fr)"/>
+<g fill="#c4912f">
+  <circle cx="481.0" cy="32" r="2"/><circle cx="719.0" cy="32" r="2"/>
+  <path class="tw" d="M354.0,32 l4,-4 l4,4 l-4,4Z"/><path class="tw" style="animation-delay:-1.4s" d="M838.0,32 l4,-4 l4,4 l-4,4Z"/>
+</g>
+<g transform="translate(498.0,31.5) scale(0.86)" fill="#c4912f"><path d="M0,-13.5 C3.4,-8.5 3.8,-3 1.7,2 H-1.7 C-3.8,-3 -3.4,-8.5 0,-13.5Z"/><path d="M-1.9,2 C-2.6,-3 -5.6,-7.4 -8.8,-6.6 C-11.8,-5.8 -11.6,-1.2 -8.4,-0.6 C-8.9,-2.6 -6.9,-3.4 -5.6,-1.6 C-4.8,-0.4 -4.4,0.8 -4.2,2Z"/><path d="M-1.9,2 C-2.6,-3 -5.6,-7.4 -8.8,-6.6 C-11.8,-5.8 -11.6,-1.2 -8.4,-0.6 C-8.9,-2.6 -6.9,-3.4 -5.6,-1.6 C-4.8,-0.4 -4.4,0.8 -4.2,2Z" transform="scale(-1,1)"/><rect x="-5.8" y="2" width="11.6" height="2.6" rx="1.1"/><path d="M-1.6,4.6 H1.6 L0,12.5Z"/><path d="M-1.9,4.6 C-2.8,7.2 -4.8,9.2 -7.6,8.8 C-6.2,7.8 -5.4,6.2 -4.8,4.6Z"/><path d="M-1.9,4.6 C-2.8,7.2 -4.8,9.2 -7.6,8.8 C-6.2,7.8 -5.4,6.2 -4.8,4.6Z" transform="scale(-1,1)"/></g><g transform="translate(702.0,31.5) scale(0.86)" fill="#c4912f"><path d="M0,-13.5 C3.4,-8.5 3.8,-3 1.7,2 H-1.7 C-3.8,-3 -3.4,-8.5 0,-13.5Z"/><path d="M-1.9,2 C-2.6,-3 -5.6,-7.4 -8.8,-6.6 C-11.8,-5.8 -11.6,-1.2 -8.4,-0.6 C-8.9,-2.6 -6.9,-3.4 -5.6,-1.6 C-4.8,-0.4 -4.4,0.8 -4.2,2Z"/><path d="M-1.9,2 C-2.6,-3 -5.6,-7.4 -8.8,-6.6 C-11.8,-5.8 -11.6,-1.2 -8.4,-0.6 C-8.9,-2.6 -6.9,-3.4 -5.6,-1.6 C-4.8,-0.4 -4.4,0.8 -4.2,2Z" transform="scale(-1,1)"/><rect x="-5.8" y="2" width="11.6" height="2.6" rx="1.1"/><path d="M-1.6,4.6 H1.6 L0,12.5Z"/><path d="M-1.9,4.6 C-2.8,7.2 -4.8,9.2 -7.6,8.8 C-6.2,7.8 -5.4,6.2 -4.8,4.6Z"/><path d="M-1.9,4.6 C-2.8,7.2 -4.8,9.2 -7.6,8.8 C-6.2,7.8 -5.4,6.2 -4.8,4.6Z" transform="scale(-1,1)"/></g>
+<text x="600.0" y="42.5" text-anchor="middle" textLength="124" lengthAdjust="spacingAndGlyphs"
+      font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif" font-size="31" fill="#d8402f">About me</text>
+</svg>
