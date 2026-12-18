@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="mascot">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#15111b"/><stop offset=".55" stop-color="#1d1320"/>
+  <stop offset="1" stop-color="#2a1520"/>
+</linearGradient>
+<radialGradient id="sun" cx=".4" cy=".35" r=".75">
+  <stop offset="0" stop-color="#ee5a3e"/><stop offset=".6" stop-color="#d8402f"/>
+  <stop offset="1" stop-color="#9f231f"/>
+</radialGradient>
+<radialGradient id="halo">
+  <stop offset=".55" stop-color="#d8402f" stop-opacity=".5"/>
+  <stop offset="1" stop-color="#d8402f" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="snowbank" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#f6f3f1"/><stop offset="1" stop-color="#d6cfdb"/>
+</linearGradient>
+<linearGradient id="cloak" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#e24a35"/><stop offset="1" stop-color="#9f231f"/>
+</linearGradient>
+<radialGradient id="fur" cx=".5" cy=".35" r=".8">
+  <stop offset="0" stop-color="#f0d0a8"/><stop offset="1" stop-color="#e9c49b"/>
+</radialGradient>
+</defs>
+<style>
+.fall{animation:fall0 12s linear infinite}
+@keyframes fall0{0%{transform:translate(0,-30px) rotate(0deg);opacity:0}6%{opacity:1}88%{opacity:1}100%{transform:translate(56px,370px) rotate(-314deg);opacity:0}}.f0{animation-name:fall0}@keyframes fall1{0%{transform:translate(0,-30px) rotate(0deg);opacity:0}6%{opacity:1}88%{opacity:1}100%{transform:translate(78px,370px) rotate(-477deg);opacity:0}}.f1{animation-name:fall1}@keyframes fall2{0%{transform:translate(0,-30px) rotate(0deg);opacity:0}6%{opacity:1}88%{opacity:1}100%{transform:translate(85px,370px) rotate(365deg);opacity:0}}.f2{animation-name:fall2}@keyframes fall3{0%{transform:translate(0,-30px) rotate(0deg);opacity:0}6%{opacity:1}88%{opacity:1}100%{transform:translate(176px,370px) rotate(294deg);opacity:0}}.f3{animation-name:fall3}@keyframes fall4{0%{transform:translate(0,-30px) rotate(0deg);opacity:0}6%{opacity:1}88%{opacity:1}100%{transform:translate(175px,370px) rotate(539deg);opacity:0}}.f4{animation-name:fall4}@keyframes fall5{0%{transform:translate(0,-30px) rotate(0deg);opacity:0}6%{opacity:1}88%{opacity:1}100%{transform:translate(94px,370px) rotate(-268deg);opacity:0}}.f5{animation-name:fall5}
+@keyframes snowfall{0%{transform:translate(0,-10px)}100%{transform:translate(46px,350px)}}
+.snowfall{animation-name:snowfall}
+@keyframes sway{from{transform:translateX(-9px)}to{transform:translateX(9px)}}
+.sway{animation:sway 3s ease-in-out infinite alternate}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+.bob{animation:bob 3.4s ease-in-out infinite}
+@keyframes breathe{0%,100%{transform:scale(1,1)}50%{transform:scale(1.012,1.022)}}
+.breathe{animation:breathe 3.4s ease-in-out infinite}
+@keyframes blink{0%,91%,100%{transform:scaleY(1)}94%,96%{transform:scaleY(.08)}}
+.blink{animation:blink 4.6s ease-in-out infinite}
+@keyframes twitch{0%,78%,100%{transform:rotate(0)}82%{transform:rotate(-13deg)}86%{transform:rotate(5deg)}90%{transform:rotate(-7deg)}94%{transform:rotate(0)}}
+.ear-twitch{animation:twitch 6.2s ease-in-out infinite}
+.ear-twitch.late{animation-duration:9.4s;animation-delay:-3s}
+@keyframes wag{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(11deg)}}
+.wag{animation:wag 1.5s ease-in-out infinite}
+@keyframes bell{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+.bell{animation:bell 3.4s ease-in-out infinite}
+@keyframes charm{from{transform:rotate(-4.5deg)}to{transform:rotate(4.5deg)}}
+.charm{animation:charm 3.8s ease-in-out infinite alternate}
+@keyframes motif{0%{opacity:0}5%,22%{opacity:.8}28%,100%{opacity:0}}
+.motif{opacity:0;animation:motif 28s ease-in-out infinite}
+@keyframes trace{0%,2%{stroke-dashoffset:1}15%,100%{stroke-dashoffset:0}}
+.trace{stroke-dasharray:1;animation:trace 28s ease-out infinite}
+.m2,.m2 .trace{animation-delay:-21s}.m3,.m3 .trace{animation-delay:-14s}.m4,.m4 .trace{animation-delay:-7s}
+@keyframes lilysway{from{transform:rotate(-1.6deg)}to{transform:rotate(1.6deg)}}
+.lilysway{animation:lilysway 4.6s ease-in-out infinite alternate}
+@keyframes wave{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(13deg)}}
+.wave{animation:wave 1.1s ease-in-out infinite}
+@keyframes tw{from{opacity:.12}to{opacity:1}}
+.tw{animation:tw 3s ease-in-out infinite alternate}
+@keyframes shoot{0%,93%{transform:translateX(0);opacity:0}94.5%{opacity:1}100%{transform:translateX(250px);opacity:0}}
+.shoot{opacity:0;animation:shoot 19s linear infinite}
+@keyframes tram{0%{transform:translate(396px,291px);opacity:0}5%,55%{opacity:1}60%,100%{transform:translate(640px,280.5px);opacity:0}}
+.tram{opacity:0;animation:tram 30s linear infinite}
+@keyframes cattail{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(12deg)}}
+.cattail{animation:cattail 3.2s ease-in-out infinite}
+@keyframes drift{from{transform:translateX(-12px)}to{transform:translateX(14px)}}
+.drift{animation:drift 17s ease-in-out infinite alternate}
+@keyframes glow{0%,100%{opacity:.5}50%{opacity:.95}}
+.glow{animation:glow 6s ease-in-out infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ring{animation:spin 90s linear infinite}
+@keyframes draw{from{stroke-dashoffset:300}to{stroke-dashoffset:0}}
+.draw{stroke-dasharray:300;animation:draw 2.2s ease-out both}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.rise{animation:rise 1.2s ease-out both}
+.rise.d1{animation-delay:.25s}.rise.d2{animation-delay:.9s}
+@media (prefers-reduced-motion:reduce){.bob,.breathe,.blink,.ear-twitch,.wag,.bell,.glow,.ring,.sway,.charm,.lilysway,.wave,.tw,.cattail,.drift{animation:none}.shoot,.tram{display:none}.motif{animation:none;opacity:.3}.trace{animation:none;stroke-dasharray:none}}
+</style>
+<g transform="translate(120,226)">
+<g class="mascot">
+  <ellipse cx="0" cy="3" rx="54" ry="7" fill="#4b3a5c" opacity=".28"/>
+  <g class="breathe">
+    <!-- legs and shoes -->
+    <rect x="-21" y="-22" width="17" height="20" rx="5" fill="#2d2d38"/>
+    <rect x="4" y="-22" width="17" height="20" rx="5" fill="#2d2d38"/>
+    <ellipse cx="-14" cy="-1" rx="12" ry="6" fill="#4a2f2a"/>
+    <ellipse cx="14" cy="-1" rx="12" ry="6" fill="#4a2f2a"/>
+    <!-- hood resting on the shoulders -->
+    <path d="M-41,-73 C-50,-92 -42,-110 -30,-114 L30,-114 C42,-110 50,-92 41,-73 C24,-63 -24,-63 -41,-73Z" fill="#1a2344"/>
+    <!-- jacket: navy shell, red chest band -->
+    <clipPath id="jacket"><path d="M-27,-80 C-43,-66 -45,-36 -41,-16 Q0,-8 41,-16 C45,-36 43,-66 27,-80Z"/></clipPath>
+    <path d="M-27,-80 C-43,-66 -45,-36 -41,-16 Q0,-8 41,-16 C45,-36 43,-66 27,-80Z" fill="#26335f"/>
+    <g clip-path="url(#jacket)">
+      <path d="M-50,-53 Q0,-62 50,-53 V-31 Q0,-40 -50,-31Z" fill="url(#cloak)"/>
+      <path d="M-50,-53 Q0,-62 50,-53" fill="none" stroke="#e9ecf5" stroke-width="1.5"/>
+      <path d="M-50,-21 Q0,-13 50,-21 V0 H-50Z" fill="#1a2344"/>
+    </g>
+    <path d="M0,-72 V-12" stroke="#b9c2d6" stroke-width="1.3"/>
+    <!-- resting arm, with the watch -->
+    <g transform="translate(-37,-67) rotate(9)">
+      <rect x="-9" y="-2" width="18" height="37" rx="9" fill="#26335f"/><rect x="-9" y="17" width="18" height="8" fill="url(#cloak)"/><rect x="-9" y="29" width="18" height="6" rx="2.5" fill="#1a2344"/>
+      <circle cx="0" cy="42" r="7" fill="#f5d5b8"/>
+      <rect x="-7.5" y="35.5" width="15" height="3.6" rx="1.4" fill="#20202a"/>
+      <rect x="-3" y="34.6" width="6" height="5.2" rx="1.3" fill="#cfc9bf"/>
+    </g>
+    <path d="M17,-38.5 h12" stroke="#1a2344" stroke-width="1.5" stroke-linecap="round"/>
+    <rect x="16" y="-40" width="2.4" height="3.6" rx=".8" fill="#b9c2d6"/>
+  </g>
+  <!-- waving arm -->
+  <g transform="translate(34,-66)"><g class="wave">
+    <g transform="rotate(-142)">
+      <rect x="-9" y="-2" width="18" height="37" rx="9" fill="#26335f"/><rect x="-9" y="17" width="18" height="8" fill="url(#cloak)"/><rect x="-9" y="29" width="18" height="6" rx="2.5" fill="#1a2344"/>
+      <circle cx="0" cy="41" r="7.6" fill="#f5d5b8"/>
+      <path d="M-5,45 q1,5 2.4,0 M-1.2,46.5 q1,5 2.4,0 M2.6,45 q1,5 2.4,0" fill="#f5d5b8" stroke="#e8bd9c" stroke-width=".8"/>
+    </g>
+  </g></g>
+  <g class="bob">
+    <!-- hair behind the head: some lift on top, close at the sides -->
+    <path fill="#35261f" d="M-45,-112 C-51,-124 -49,-141 -38,-151 C-34,-158 -24,-162 -14,-158
+      C-8,-165 6,-167 12,-160 C22,-165 36,-160 40,-150 C50,-141 51,-124 45,-112Z"/>
+    <g fill="#35261f">
+      <path d="M-5,-162 q3,-8 11,-8 q-5,4 -3,9Z"/><path d="M24,-159 q8,-8 15,-3 q-8,1 -9,9Z"/>
+    </g>
+    <!-- ears, head -->
+    <circle cx="-43" cy="-103" r="7.5" fill="#f5d5b8"/><circle cx="43" cy="-103" r="7.5" fill="#f5d5b8"/>
+    <circle cx="-43.5" cy="-103" r="3.6" fill="#e8bd9c"/><circle cx="43.5" cy="-103" r="3.6" fill="#e8bd9c"/>
+    <ellipse cx="0" cy="-106" rx="43.5" ry="39" fill="#f5d5b8"/>
+    <!-- side locks over the ears -->
+    <g fill="#35261f">
+      <path d="M-46,-124 C-49,-117 -48,-111 -45,-106 C-45,-112 -43,-117 -40,-121Z"/>
+      <path d="M46,-124 C49,-117 48,-111 45,-106 C45,-112 43,-117 40,-121Z"/>
+    </g>
+    <!-- fringe: wavy locks swept to one side -->
+    <path fill="#35261f" d="M-44.5,-110 C-48,-128 -42,-146 -22,-149 C-8,-152 10,-152 24,-149 C42,-146 48,-128 44.5,-110
+      C43,-114 41,-117 38,-120 C30,-121 30,-128 26,-130 C23,-126 20,-125 21,-121
+      C13,-122 9,-129 5,-131 C2,-127 -1,-124 0,-120 C-8,-121 -13,-129 -17,-131
+      C-20,-127 -23,-125 -22,-121 C-30,-122 -34,-127 -38,-129 C-41,-124 -43,-117 -44.5,-110Z"/>
+    <g fill="none" stroke="#5c4436" stroke-width="1.5" stroke-linecap="round" opacity=".9">
+      <path d="M-32,-145 C-20,-150 -9,-146 -3,-135"/><path d="M-12,-154 C5,-157 16,-149 20,-137"/>
+      <path d="M12,-155 C26,-153 34,-145 37,-134"/><path d="M-41,-136 C-38,-144 -33,-147 -28,-142"/>
+      <path d="M-22,-140 C-18,-136 -17,-132 -19,-128"/>
+    </g>
+    <!-- brows, eyes, nose, mouth -->
+    <g fill="none" stroke="#2b1e18" stroke-width="3.6" stroke-linecap="round">
+      <path d="M-26,-118 Q-18,-122 -10,-118.5"/><path d="M26,-118 Q18,-122 10,-118.5"/>
+    </g>
+    <ellipse cx="-31" cy="-95" rx="7" ry="4.2" fill="#ee8c9c" opacity=".45"/>
+    <ellipse cx="31" cy="-95" rx="7" ry="4.2" fill="#ee8c9c" opacity=".45"/>
+    <g transform="translate(-17.5,-107)"><g class="blink"><ellipse rx="5.2" ry="6.6" fill="#3a2418"/><circle cx="1.8" cy="-2.4" r="1.9" fill="#fff"/><circle cx="-1.5" cy="2.2" r=".9" fill="#fff" opacity=".7"/></g></g><g transform="translate(17.5,-107)"><g class="blink"><ellipse rx="5.2" ry="6.6" fill="#3a2418"/><circle cx="1.8" cy="-2.4" r="1.9" fill="#fff"/><circle cx="-1.5" cy="2.2" r=".9" fill="#fff" opacity=".7"/></g></g>
+    <g fill="none" stroke="#2b1e18" stroke-width="1.5" stroke-linecap="round" opacity=".85">
+      <path d="M-23.5,-110.5 Q-17.5,-115 -11.5,-110.5"/><path d="M23.5,-110.5 Q17.5,-115 11.5,-110.5"/>
+    </g>
+    <path d="M-2,-98 q2.2,2.6 4.4,0" fill="none" stroke="#e8bd9c" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M-6.5,-88 Q0,-83 6.5,-88" fill="none" stroke="#a5533f" stroke-width="1.9" stroke-linecap="round"/>
+  </g>
+  <!-- collar zipped up to the chin, drawstrings -->
+  <path d="M-26,-77 C-14,-69 14,-69 26,-77 L28,-64 C14,-55 -14,-55 -28,-64Z" fill="#35447c"/>
+  <path d="M0,-71 V-57" stroke="#b9c2d6" stroke-width="1.3"/>
+  <rect x="-1.6" y="-70" width="3.2" height="5" rx="1" fill="#b9c2d6"/>
+  <g fill="none" stroke="#e9ecf5" stroke-width="1.3" stroke-linecap="round">
+    <path d="M-10,-60 q-2,8 -1,15"/><path d="M10,-60 q2,8 1,14"/>
+  </g>
+  <rect x="-12.2" y="-45.5" width="2.6" height="4" rx="1" fill="#b9c2d6"/><rect x="9.8" y="-46.5" width="2.6" height="4" rx="1" fill="#b9c2d6"/>
+</g></g>
+</svg>
